@@ -1,0 +1,1 @@
+<img src="https://assets.cdn.filesafe.space/euGPcX1yHOFDS3eRN8JF/media/69a572c4b617a7aa92801334.png" {{ $attributes }}>
